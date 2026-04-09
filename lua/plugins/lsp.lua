@@ -23,6 +23,10 @@ return {
         capabilities = capabilities,
       })
 
+      vim.lsp.config("jsonls", {
+        capabilities = capabilities,
+      })
+
       vim.lsp.config("gopls", {
         capabilities = capabilities,
       })
@@ -39,7 +43,23 @@ return {
         capabilities = capabilities,
       })
 
-      vim.lsp.config("tsserver", {
+      vim.lsp.config("ts_ls", {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.config("pyright", {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.config("terraformls", {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.config("tailwindcss", {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.config("emmet_ls", {
         capabilities = capabilities,
       })
 
@@ -56,12 +76,16 @@ return {
       -- Enable all configured LSPs
       vim.lsp.enable({
         "lua_ls",
+        "jsonls",
         "gopls",
         "cssls",
         "html",
         "htmx",
-        "tsserver",
+        "ts_ls",
         "omnisharp",
+        "terraformls",
+        "tailwindcss",
+        "emmet_ls",
       })
 
       vim.keymap.set('n', '<leader>rn', vim.lsp.buf.rename, {})
